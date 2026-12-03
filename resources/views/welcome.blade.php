@@ -52,7 +52,7 @@
         }
 
         footer {
-            background-color: #1e293b;
+            background-color: #e61111;
             color: #cbd5e1;
             text-align: center;
             padding: 15px;
