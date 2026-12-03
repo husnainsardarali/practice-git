@@ -10,6 +10,6 @@
 </header>
 <body>
 <h1>Welcome to Our Website</h1>
-<p>This is the home page.</p>
+<p>This is the home page. this is new contact information.</p>
 </body>
 </html>
