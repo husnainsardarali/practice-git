@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<header>
+    <h1>My Git Learning Website</h1>
+</header>
 <body>
 <h1>Welcome to Laravel</h1>
 </body>
