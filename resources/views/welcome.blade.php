@@ -9,7 +9,8 @@
     <h1>My Git Learning Website</h1>
 </header>
 <body>
-<h1>Welcome to Laravel</h1>
+<h1>Contact Us</h1>
+<p>Contact us for more information.</p>
 </body>
 <footer>
     <p>Copyright 2026 My Website</p>
