@@ -69,6 +69,7 @@
     <main>
         <h1>Welcome to Our Website</h1>
         <p>This is video sdk.</p>
+        <p>We are learning git and laravel.</p>
     </main>
 
     <footer>
