@@ -12,4 +12,7 @@
 <h1>Welcome to Our Website</h1>
 <p>This is the home page.</p>
 </body>
+<footer>
+    <p>Copyright 2026 My Website</p>
+</footer>
 </html>
