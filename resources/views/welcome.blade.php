@@ -10,7 +10,7 @@
 </header>
 <body>
 <h1>Welcome to Our Website</h1>
-<p>This is zoom meeting.</p>
+<p>This is video sdk.</p>
 </body>
 <footer>
     <p>Copyright 2026 My Website</p>
