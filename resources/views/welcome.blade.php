@@ -8,4 +8,7 @@
 <body>
 <h1>Welcome to Laravel</h1>
 </body>
+<footer>
+    <p>Copyright 2026 My Website</p>
+</footer>
 </html>
